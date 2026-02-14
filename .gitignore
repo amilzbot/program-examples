@@ -7,7 +7,8 @@ node_modules/
 
 **/*/node_modules
 **/*/package-lock.json
-**/*/Cargo.lock
+# Cargo.lock should be committed for reproducible builds
+# **/*/Cargo.lock
 
 **/*/.anchor
 **/*/.DS_Store
